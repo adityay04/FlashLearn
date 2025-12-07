@@ -2,7 +2,7 @@
 "use client";
 
 import { useState } from "react";
-import api from "D:\Web Development\flashlearn\frontend\app\lib\api.ts";
+import api from "../../lib/api";
 
 export default function ApiDebug() {
   const [response, setResponse] = useState<any>(null);
